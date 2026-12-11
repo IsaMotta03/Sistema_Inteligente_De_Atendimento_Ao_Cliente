@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Funcionário</title>
+    <link rel="stylesheet" href="../../src/styles/funcionario.css">
+    <script type="module" src="../../src/pages/funcionario/home.ts"></script>
+</head>
+
+<body>
+    <div class="painel">
+        <!-- Lista de conversas do setor -->
+        <aside class="lista-conversas">
+            <header class="lista-header">
+                <div class="lista-header-info">
+                    <h1>Atendimentos</h1>
+                    <span class="setor" id="nome-setor">
+                        <!-- dinamico: setor do funcionário logado -->
+                    </span>
+                </div>
+                <!-- TODO: encerrar a sessão no backend -->
+                <a href="login.html" class="btn-sair">Sair</a>
+            </header>
+
+            <div class="funcionario-info">
+                <div class="avatar" id="avatar-funcionario">
+                    <!-- dinamico -->
+                </div>
+                <span id="nome-funcionario">
+                    <!-- dinamico: nome do funcionário logado -->
+                </span>
+            </div>
+
+            <ul id="conversas">
+                <!-- dinamico: um <li> por cliente do setor, no formato abaixo -->
+                <li class="conversa">
+                    <div class="avatar">
+                        <!-- dinamico -->
+                    </div>
+                    <div class="conversa-info">
+                        <span class="conversa-nome">
+                            <!-- dinamico -->
+                        </span>
+                        <span class="conversa-previa">
+                            <!-- dinamico -->
+                        </span>
+                    </div>
+                    <span class="badge">
+                        <!-- dinamico -->
+                    </span>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Chat selecionado -->
+        <main class="chat">
+            <header class="chat-header">
+                <div class="avatar" id="avatar-cliente">
+                    <!-- dinamico -->
+                </div>
+                <h2 id="nome-cliente">
+                    <!-- dinamico -->
+                </h2>
+            </header>
+
+            <section class="chat-mensagens" id="mensagens">
+                <div class="mensagem enviada">
+                    <!-- dinamico -->
+                    <span class="hora">
+                        <!-- dinamico -->
+                    </span>
+                </div>
+                <div class="mensagem recebida">
+                    <!-- dinamico -->
+                    <span class="hora">
+                        <!-- dinamico -->
+                    </span>
+                </div>
+            </section>
+
+            <form class="chat-form" id="form-mensagem">
+                <input type="text" id="input-mensagem" placeholder="Responder ao cliente..." autocomplete="off"
+                    required>
+                <button type="submit">Enviar</button>
+            </form>
+        </main>
+    </div>
+</body>
+
+</html>

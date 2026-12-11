@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Funcionário</title>
+    <link rel="stylesheet" href="../../src/styles/login.css">
+    <script type="module" src="../../src/pages/funcionario/login.ts"></script>
+</head>
+
+<body>
+    <main class="login">
+        <a href="../../index.html" class="btn-voltar">&larr; Voltar</a>
+
+        <h1>Área do Funcionário</h1>
+        <p class="subtitulo">Entre com suas credenciais para acessar os atendimentos do seu setor.</p>
+
+        <!-- O envio é tratado em src/pages/.../login.ts -->
+        <form class="login-form" id="form-login" method="post">
+            <label for="input-usuario">Usuário</label>
+            <input type="text" id="input-usuario" name="usuario" placeholder="Digite seu usuário" autocomplete="username" required>
+
+            <label for="input-senha">Senha</label>
+            <input type="password" id="input-senha" name="senha" placeholder="Digite sua senha" autocomplete="current-password" required>
+
+            <span class="erro" id="erro-login" hidden>
+                <!-- dinamico: mensagem de erro do login -->
+            </span>
+
+            <button type="submit">Entrar</button>
+        </form>
+    </main>
+</body>
+
+</html>

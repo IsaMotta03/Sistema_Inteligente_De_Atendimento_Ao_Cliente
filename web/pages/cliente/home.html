@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cliente</title>
+    <link rel="stylesheet" href="../../src/styles/cliente.css">
+    <script type="module" src="../../src/pages/cliente/home.ts"></script>
+</head>
+
+<body>
+    <main class="chat">
+        <header class="chat-header">
+            <div class="chat-header-info">
+                <h1>Home - Atendimento</h1>
+                <span class="status">Online</span>
+                <!-- TODO: muda se offline -->
+            </div>
+            <span class="nome-cliente" id="nome-cliente">
+                <!-- dinamico: nome do cliente logado -->
+            </span>
+            <!-- TODO: encerrar a sessão no backend -->
+            <a href="login.html" class="btn-sair">Sair</a>
+        </header>
+
+        <section class="chat-mensagens" id="mensagens">
+            <div class="mensagem recebida">
+                <!-- dinamico -->
+                <span class="hora">
+                    <!-- dinamico -->
+                </span>
+            </div>
+            <div class="mensagem enviada">
+                <!-- dinamico -->
+                <span class="hora">
+                    <!-- dinamico -->
+                </span>
+            </div>
+        </section>
+
+        <form class="chat-form" id="form-mensagem">
+            <input type="text" id="input-mensagem" placeholder="Digite sua mensagem..." autocomplete="off" required>
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
+</body>
+
+</html>

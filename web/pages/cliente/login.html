@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Cliente</title>
+    <link rel="stylesheet" href="../../src/styles/login.css">
+    <script type="module" src="../../src/pages/cliente/login.ts"></script>
+</head>
+
+<body>
+    <main class="login">
+        <a href="../../index.html" class="btn-voltar">&larr; Voltar</a>
+
+        <h1>Área do Cliente</h1>
+        <p class="subtitulo">Entre na sua conta para falar com o nosso atendimento.</p>
+
+        <!-- O envio é tratado em src/pages/.../login.ts -->
+        <form class="login-form" id="form-login" method="post">
+            <label for="input-email">E-mail</label>
+            <input type="email" id="input-email" name="email" placeholder="Digite seu e-mail" autocomplete="email" required>
+
+            <label for="input-senha">Senha</label>
+            <input type="password" id="input-senha" name="senha" placeholder="Digite sua senha" autocomplete="current-password" required>
+
+            <span class="erro" id="erro-login" hidden>
+                <!-- dinamico: mensagem de erro do login -->
+            </span>
+
+            <button type="submit">Entrar</button>
+        </form>
+    </main>
+</body>
+
+</html>
