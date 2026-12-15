@@ -17,20 +17,23 @@
         <p class="subtitulo">Entre na sua conta para falar com o nosso atendimento.</p>
 
         <!-- O envio é tratado em src/pages/.../login.ts -->
-        <form class="login-form" id="form-login" method="post">
+        <form class="login-form" id="form-login" novalidate>
             <label for="input-email">E-mail</label>
-            <input type="email" id="input-email" name="email" placeholder="Digite seu e-mail" autocomplete="email" required>
+            <input type="email" id="input-email" name="email" placeholder="Digite seu e-mail" autocomplete="email"
+                required>
 
             <label for="input-senha">Senha</label>
-            <input type="password" id="input-senha" name="senha" placeholder="Digite sua senha" autocomplete="current-password" required>
+            <input type="password" id="input-senha" name="senha" placeholder="Digite sua senha"
+                autocomplete="current-password" required>
 
             <span class="erro" id="erro-login" hidden>
-                <!-- dinamico: mensagem de erro do login -->
+                <!-- TODO: dinamico: mensagem de erro do login -->
             </span>
 
             <button type="submit">Entrar</button>
         </form>
     </main>
+    <script src="../../src/pages/cliente/login.js" defer></script>
 </body>
 
 </html>
