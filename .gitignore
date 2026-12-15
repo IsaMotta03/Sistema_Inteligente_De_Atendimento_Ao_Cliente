@@ -49,6 +49,3 @@ nbdist/
 .DS_Store
 Thumbs.db
 *.swp
-
-# ===== TypeScript =====
-*.ts
