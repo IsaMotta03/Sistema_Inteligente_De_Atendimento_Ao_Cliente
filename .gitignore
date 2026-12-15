@@ -1,0 +1,54 @@
+# ===== Frontend (Node / Vite) =====
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+.vite/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ===== Backend (Java / Maven) =====
+target/
+*.class
+hs_err_pid*.log
+replay_pid*.log
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ===== Variáveis de ambiente / segredos =====
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+
+# ===== Logs =====
+*.log
+logs/
+
+# ===== IDEs =====
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/*
+!.vscode/extensions.json
+.classpath
+.project
+.settings/
+.factorypath
+bin/
+nbproject/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# ===== Sistema operacional =====
+.DS_Store
+Thumbs.db
+*.swp
+
+# ===== TypeScript =====
+*.ts
