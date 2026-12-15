@@ -1,7 +1,6 @@
 import { resolve } from 'node:path';
 import { defineConfig } from 'vite';
 
-// Cada página HTML precisa estar listada aqui para entrar no build
 export default defineConfig({
   build: {
     rollupOptions: {
